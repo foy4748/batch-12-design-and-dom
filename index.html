@@ -14,32 +14,73 @@
       rel="stylesheet"
     />
     <!-- /// -->
+    <style>
+      /* Apply borders to all elements */
+      * {
+        border: 1px solid red;
+      }
+      /* Apply borders to body */
+      body {
+        border: 2px dashed green;
+      }
+    </style>
   </head>
   <body>
     <!-- Buttons Section -->
-    <!-- 
-    <section class="h-screen flex items-center justify-center gap-4">
-      <button class="bg-cyan-700 px-6 py-3">Like</button>
-      <button class="bg-cyan-700 px-6 py-3">Comment</button>
-      <button class="bg-cyan-700 px-6 py-3">Share</button>
+    <!-- onclick="makeButtonDisable('500', 'payment-done')" -->
+    <section id="comment-history"></section>
+    <section
+      id="share-button-parent"
+      class="h-screen flex items-center justify-center gap-4"
+    >
+      <input class="outline" type="text" id="comment-input" value="" />
+      <button
+        id="like-button"
+        class="btn-primary bg-cyan-700 text-white px-6 py-3"
+      >
+        <span id="like-number">0</span>
+        Like
+      </button>
+      <button
+        id="comment-button"
+        class="btn-primary bg-cyan-700 text-white px-6 py-3"
+      >
+        Comment
+      </button>
+      <button
+        id="share-button"
+        class="btn-primary bg-cyan-700 text-white px-6 py-3"
+      >
+        Share
+      </button>
     </section>
-    -->
+
     <!-- Hero Section -->
-    <section>
+    <section class="hero-section">
       <!-- Hero Text -->
+
       <h1>A Happier Pet. A Happier You.</h1>
       <p>
         Find Your New Best Friend. Stock Up on Joy. Your one-stop for ethical
         pets, expert advice, and everything you need for a thriving companion.
       </p>
       <button>Learn More</button>
+
       <!-- Hero Image -->
-      <img src="./images/aqurium.jpg" alt="" />
+
+      <div class="w-[800px]">
+        <img
+          id="aqurium-img"
+          class="w-[800px]"
+          src="./images/aqurium.jpg"
+          alt=""
+        />
+      </div>
     </section>
 
     <!-- Pets Section -->
     <!-- Grid -->
-    <section class="hidden grid grid-cols-3 space-y-4 space-x-4">
+    <section class="grid grid-cols-3 space-y-4 space-x-4">
       <h1 class="text-3xl font-bold">Our Pets</h1>
       <!-- Single Pet Card -->
       <div class="w-full border rounded-lg">
@@ -116,5 +157,7 @@
         </article>
       </div>
     </section>
+
+    <script src="./index.js"></script>
   </body>
 </html>
